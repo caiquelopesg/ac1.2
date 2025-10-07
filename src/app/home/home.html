@@ -1,0 +1,14 @@
+<div class="container mt-4">
+  <h1 class="text-center mb-4">Bem-vindo a FacenStore!</h1>
+
+  <div class="text-center mb-3">
+    <button class="btn btn-primary" (click)="toggleBanner()">
+      {{ showBanner ? 'Ocultar Banner' : 'Mostrar Banner' }}
+    </button>
+  </div>
+
+  <div *ngIf="showBanner" class="alert alert-warning text-center shadow-sm">
+    <h4>Promoção Especial da Semana!</h4>
+    <p>Aproveite descontos imperdíveis em diversos produtos!</p>
+  </div>
+</div>
